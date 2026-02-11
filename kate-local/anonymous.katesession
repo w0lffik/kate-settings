@@ -1,0 +1,182 @@
+[Document 0]
+Bookmarks=
+Encoding=UTF-8
+Highlighting=None
+Highlighting Set By User=false
+Indentation Mode=normal
+Mode=Normal
+Mode Set By User=false
+URL=file:///home/irina/Загрузки/Telegram Desktop/Для экзамена.txt
+
+[Kate Plugins]
+cmaketoolsplugin=false
+compilerexplorer=false
+eslintplugin=false
+externaltoolsplugin=true
+formatplugin=false
+katebacktracebrowserplugin=false
+katebuildplugin=false
+katecloseexceptplugin=false
+katecolorpickerplugin=false
+katectagsplugin=false
+katefilebrowserplugin=false
+katefiletreeplugin=true
+kategdbplugin=false
+kategitblameplugin=false
+katekonsoleplugin=true
+kateprojectplugin=true
+katereplicodeplugin=false
+katesearchplugin=true
+katesnippetsplugin=false
+katesqlplugin=false
+katesymbolviewerplugin=false
+katexmlcheckplugin=false
+katexmltoolsplugin=false
+keyboardmacrosplugin=false
+ktexteditorpreviewplugin=false
+latexcompletionplugin=false
+lspclientplugin=true
+openlinkplugin=false
+rainbowparens=false
+tabswitcherplugin=true
+textfilterplugin=true
+
+[MainWindow0]
+2 screens: Height=1224
+2 screens: Width=1324
+2 screens: XPosition=1035
+2 screens: YPosition=119
+Active ViewSpace=0
+DisplayPort-0 HDMI-A-0=HDMI-A-0
+Kate-MDI-H-Splitter=0,1284,0
+Kate-MDI-Sidebar-0-Bar-0-TvList=kate_private_plugin_katefiletreeplugin,kateproject,kateprojectgit,lspclient_symbol_outline
+Kate-MDI-Sidebar-0-LastSize=200
+Kate-MDI-Sidebar-0-SectSizes=0
+Kate-MDI-Sidebar-0-Splitter=1141
+Kate-MDI-Sidebar-1-Bar-0-TvList=
+Kate-MDI-Sidebar-1-LastSize=200
+Kate-MDI-Sidebar-1-SectSizes=0
+Kate-MDI-Sidebar-1-Splitter=1141
+Kate-MDI-Sidebar-2-Bar-0-TvList=
+Kate-MDI-Sidebar-2-LastSize=200
+Kate-MDI-Sidebar-2-SectSizes=0
+Kate-MDI-Sidebar-2-Splitter=1284
+Kate-MDI-Sidebar-3-Bar-0-TvList=output,diagnostics,kate_plugin_katesearch,kateprojectinfo,kate_private_plugin_katekonsoleplugin
+Kate-MDI-Sidebar-3-LastSize=200
+Kate-MDI-Sidebar-3-SectSizes=0
+Kate-MDI-Sidebar-3-Splitter=905
+Kate-MDI-Sidebar-Style=2
+Kate-MDI-Sidebar-Visible=true
+Kate-MDI-ToolView-diagnostics-Position=3
+Kate-MDI-ToolView-diagnostics-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-diagnostics-Visible=false
+Kate-MDI-ToolView-kate_plugin_katesearch-Position=3
+Kate-MDI-ToolView-kate_plugin_katesearch-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kate_plugin_katesearch-Visible=false
+Kate-MDI-ToolView-kate_private_plugin_katefiletreeplugin-Position=0
+Kate-MDI-ToolView-kate_private_plugin_katefiletreeplugin-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kate_private_plugin_katefiletreeplugin-Visible=false
+Kate-MDI-ToolView-kate_private_plugin_katekonsoleplugin-Position=3
+Kate-MDI-ToolView-kate_private_plugin_katekonsoleplugin-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kate_private_plugin_katekonsoleplugin-Visible=false
+Kate-MDI-ToolView-kateproject-Position=0
+Kate-MDI-ToolView-kateproject-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kateproject-Visible=false
+Kate-MDI-ToolView-kateprojectgit-Position=0
+Kate-MDI-ToolView-kateprojectgit-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kateprojectgit-Visible=false
+Kate-MDI-ToolView-kateprojectinfo-Position=3
+Kate-MDI-ToolView-kateprojectinfo-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-kateprojectinfo-Visible=false
+Kate-MDI-ToolView-lspclient_symbol_outline-Position=0
+Kate-MDI-ToolView-lspclient_symbol_outline-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-lspclient_symbol_outline-Visible=false
+Kate-MDI-ToolView-output-Position=3
+Kate-MDI-ToolView-output-Show-Button-In-Sidebar=true
+Kate-MDI-ToolView-output-Visible=false
+Kate-MDI-V-Splitter=0,1141,0
+State=AAAA/wAAAAD9AAAAAAAABSwAAASNAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAAAAAAGABoAGEAbQBiAHUAcgBnAGUAcgBCAGEAcgEAAAMF/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+
+[MainWindow0 Settings]
+2 screens: Height=1224
+2 screens: Width=1324
+2 screens: XPosition=1035
+2 screens: YPosition=119
+DisplayPort-0 HDMI-A-0=HDMI-A-0
+State=AAAA/wAAAAD9AAAAAAAABSwAAASNAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAIAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAAAAAAGABoAGEAbQBiAHUAcgBnAGUAcgBCAGEAcgEAAAMF/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+WindowState=8
+
+[MainWindow0-Splitter 0]
+Children=MainWindow0-ViewSpace 0
+Orientation=1
+Sizes=1284
+
+[MainWindow0-ViewSpace 0]
+Active View=file:///home/irina/Загрузки/Telegram Desktop/Для экзамена.txt
+Count=1
+Documents=file:///home/irina/Загрузки/Telegram Desktop/Для экзамена.txt
+View 0=file:///home/irina/Загрузки/Telegram Desktop/Для экзамена.txt
+
+[MainWindow0-ViewSpace 0 file:///home/irina/Загрузки/Telegram Desktop/Для экзамена.txt]
+CursorColumn=0
+CursorLine=0
+Dynamic Word Wrap=true
+JumpList=
+TextFolding={"checksum":"5e6aab45816d6cbcd9ca89fbcae2a036722442e0","ranges":[]}
+ViMarks=
+
+[Open Documents]
+Count=1
+
+[Open MainWindows]
+Count=1
+
+[Plugin:kateprojectplugin:]
+projects=
+
+[Plugin:katesearchplugin:MainWindow:0]
+BinaryFiles=false
+CurrentExcludeFilter=-1
+CurrentFilter=-1
+ExcludeFilters=
+ExpandSearchResults=false
+Filters=
+FollowSymLink=false
+HiddenFiles=false
+MatchCase=false
+Place=1
+Recursive=true
+Replaces=
+Search=
+SearchAsYouTypeAllProjects=true
+SearchAsYouTypeCurrentFile=true
+SearchAsYouTypeFolder=true
+SearchAsYouTypeOpenFiles=true
+SearchAsYouTypeProject=true
+SearchDiskFiles=
+SearchDiskFiless=
+UseRegExp=false
+
+[Recent Files]
+File1[$e]=$HOME/Загрузки/infrastructure-master-etc/etc/fluentd/config.d/nginx.conf
+File10[$e]=$HOME/Загрузки/Telegram Desktop/Для экзамена.txt
+File2[$e]=$HOME/.cache/.fr-Q4JIK3/infrastructure-master-etc-redis/etc/redis/redis.conf
+File3[$e]=$HOME/Документы/Инфраструктурв/infrastructure-master-install/install/debian/pre_install.sh
+File4[$e]=$HOME/.cache/.fr-0PVGK3/installer-master-etc-systemd/etc/systemd/dialer.service
+File5[$e]=$HOME/Загрузки/dialer_api_3.6_to_3.7.2.diff (1).html
+File6[$e]=$HOME/Документы/systemd/dialer.service
+File7[$e]=$HOME/.cache/.fr-FV66J3/infrastructure-master/.env.example
+File8[$e]=$HOME/.cache/.fr-4HAKK3/infrastructure-master/install/debian/pre_install.sh
+File9[$e]=$HOME/Загрузки/Telegram Desktop/Команды
+Name1[$e]=nginx.conf
+Name10[$e]=Для экзамена.txt
+Name2[$e]=redis.conf
+Name3[$e]=pre_install.sh
+Name4[$e]=dialer.service
+Name5[$e]=dialer_api_3.6_to_3.7.2.diff (1).html
+Name6[$e]=dialer.service
+Name7[$e]=.env.example
+Name8[$e]=pre_install.sh
+Name9[$e]=Команды
